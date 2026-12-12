@@ -69,6 +69,19 @@ One process: the stub runs `client/`'s own Vite with its `vite.config.ts`, so HM
 Refresh work on the stub's port. The API still goes to the FES. If port 3102 is taken, pass
 `--port <n>`, set `SHELL_STUB_PORT`, or use `--port 0` for any free port.
 
+### In a tenant's brand
+
+```sh
+pnpm standalone -- --brand-name orga --brand-seed '#0284c7'
+pnpm standalone:dev -- --brand-name orga --brand-seed '#0284c7'
+```
+
+The stub uses the `arun` brand unless given a tenant's (MVP-4): the name and seed in that tenant's
+`BRAND_NAME` and `BRAND_SEED`, from which its Shell FES makes its brand. Catalog then looks as it does in that
+tenant's Shell, in every theme. Catalog needs no code for it: its styles read only the design
+system's semantic tokens. `SHELL_STUB_BRAND_NAME` and `SHELL_STUB_BRAND_SEED` override the flags; both
+are given, or neither, and a bad value stops the stub at start (see the stub's README).
+
 ## Deploy
 
 `.github/workflows/deploy-staging.yml` (paused during MVP-3 phase 2) deploys Catalog to staging on Cloud Run: on every push to `main`

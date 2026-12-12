@@ -24,8 +24,8 @@ importers:
   .:
     devDependencies:
       '@arun-shop/shell-stub':
-        specifier: 0.3.0
-        version: 0.3.0
+        specifier: 0.4.0
+        version: 0.4.0
       '@eslint/js':
         specifier: 10.0.1
         version: 10.0.1(eslint@10.13.0)
@@ -219,8 +219,8 @@ packages:
       react: '>=19.0.0'
       react-dom: '>=19.0.0'
 
-  '@arun-shop/shell-stub@0.3.0':
-    resolution: {integrity: sha512-kzMHpl9vU3Kh/u1X77omRretu4kY97SGEpNCcELaqkBdSVgV8nHkhMots8GZ4EtwsnPbhT4PSdz27vlw4mFljw==}
+  '@arun-shop/shell-stub@0.4.0':
+    resolution: {integrity: sha512-0UdtJ6C+Fa7ysl/s9hqi7kEPwG0bqL/WbBqfJc6nBz3J7NPOO/F8v/aLTgBkx3xd02wG+25F7cgc7e38W96CPw==}
     engines: {node: '>=24.22.1'}
     hasBin: true
 
@@ -2556,8 +2556,9 @@ snapshots:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  '@arun-shop/shell-stub@0.3.0':
+  '@arun-shop/shell-stub@0.4.0':
     dependencies:
+      '@arun-dev/tokens': 1.0.0
       express: 5.3.0
       http-proxy-middleware: 4.2.0
     transitivePeerDependencies:
